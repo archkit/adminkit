@@ -12,6 +12,11 @@
     padding: 3rem 1.5rem;
     text-align: center;
     color: var(--text-muted);
+    /* 中央寄せの短い文は 1 行ごとの長さが目に入るので、日本語を文節の切れ目で折り（語の途中で
+       折らない）、行の長さをそろえる（最後の行が 1〜2 字だけにならない）。見出しと説明文に受け継がせる。
+       auto-phrase が効くのは Chrome / Edge だけで、Safari / Firefox では通常の折り返しになる */
+    word-break: auto-phrase;
+    text-wrap: balance;
 
     > svg, > i {
       width: 2.5rem;

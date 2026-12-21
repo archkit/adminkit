@@ -894,6 +894,7 @@ JS の動作:
 - `text-align: center` で中央寄せ
 - `padding: 3rem 1.5rem` で上下に十分な余白
 - `gap: 0.75rem` で要素間の間隔
+- `word-break: auto-phrase` と `text-wrap: balance` で、見出しと説明文の日本語を文節の切れ目で折り、行の長さをそろえる（auto-phrase が効くのは Chrome / Edge だけ。Safari / Firefox では通常の折り返し）
 
 ### パーツ
 
